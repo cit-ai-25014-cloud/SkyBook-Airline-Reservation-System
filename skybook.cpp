@@ -18,7 +18,7 @@ void Flight::cancel() {
 }
 
 bool Flight::book() {
-    if (seats == 0) return false;
+    if (seats <= 0 ) return false;
     seats--;
     return true;
 }
