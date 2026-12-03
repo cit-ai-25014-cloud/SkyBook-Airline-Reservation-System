@@ -53,6 +53,8 @@ void Booking::display() const {
         cout << " | Economy $200";
     else
         cout << " | Business $500";
+
+    cout << endl;
 }
 
 BookingSystem::BookingSystem() : nextId(1) {}
