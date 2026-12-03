@@ -25,7 +25,6 @@ SkyBook is a console flight ticket booking system. It lets the user view availab
 
 - **Encapsulation:** all data members are `private`, accessed through functions.
 - **Inheritance:** `Passenger` inherits from `Person`.
-- **Operator overloading:** `operator<<` prints a `Booking` directly with `cout`.
 - **Namespace:** all classes are grouped in `SkyBook`.
 - **File I/O:** bookings are saved to and loaded from `bookings.txt`.
 
